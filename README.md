@@ -12,8 +12,8 @@ Python & Data Science réalisés sur Google Colab.
 
 ## Travaux dirigés
 
-| TD | Sujet | Statut |
-|----|-------|--------|
+| TD | Statut |
+|----|-------|
 | [TD1](td01_enonce.ipynb) | :white_check_mark: |
 | [TD2](td02_enonce.ipynb) | :white_check_mark: |
 | [TD3](td03_enonce.ipynb) | :white_check_mark: |
@@ -22,7 +22,8 @@ Python & Data Science réalisés sur Google Colab.
 | [td6](td06_enonce.ipynb) | ✅  |
 | [td7](td07_enonde.ipynb) | ✅  |
 | [td8](td08_enonce.ipynb) | ✅  |
-| [td10](td10_enonce.ipynb) | ✅  |
+| [td10](td10_enonce.ipynb) | ✅ |
+| [td11](td11_enonce.ipynb) | ✅ |
 
 ## Crédits
 
